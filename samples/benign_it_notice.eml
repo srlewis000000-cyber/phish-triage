@@ -1,0 +1,38 @@
+Return-Path: <it-help@example.org>
+Received: from app01.example.org (app01.example.org [192.0.2.31])
+	by inbox.example.org with ESMTPS id 77D10; Tue, 8 Dec 2026 14:02:11 -0700
+Authentication-Results: inbox.example.org;
+	spf=pass smtp.mailfrom=example.org;
+	dkim=pass header.d=example.org;
+	dmarc=pass header.from=example.org
+From: Example IT Help Desk <it-help@example.org>
+To: all-staff@example.org
+Subject: Scheduled VPN maintenance on Saturday
+Date: Tue, 8 Dec 2026 14:02:00 -0700
+Message-ID: <vpn-maint-1208@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: text/plain; charset="utf-8"
+
+Hi everyone,
+
+The VPN will be down for maintenance this Saturday from 8 AM to 11 AM.
+After the update, the VPN client will ask you to reset your password the
+next time you connect. You can do that from the IT portal:
+https://it.example.org/vpn
+
+The setup guide is attached. Questions go to the help desk queue as usual.
+
+Thanks,
+IT Help Desk
+
+--outer
+Content-Type: application/pdf; name="VPN_setup_guide.pdf"
+Content-Disposition: attachment; filename="VPN_setup_guide.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJSBTeW50aGV0aWMgc2FtcGxlIGZpbGUgZm9yIHBoaXNoLXRyaWFnZSB0ZXN0cwolJUVPRgo=
+
+--outer--

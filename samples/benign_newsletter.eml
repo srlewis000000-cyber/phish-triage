@@ -1,0 +1,40 @@
+Return-Path: <bounce-7731@mail.news.example.com>
+Received: from mx.example.org (mx.example.org [192.0.2.10])
+	by inbox.example.org with ESMTPS id 4F2A1; Mon, 7 Dec 2026 09:15:04 -0700
+Authentication-Results: mx.example.org;
+	spf=pass smtp.mailfrom=mail.news.example.com;
+	dkim=pass header.d=example.com;
+	dmarc=pass header.from=example.com
+Received: from mail.news.example.com (mail.news.example.com [192.0.2.25])
+	by mx.example.org with ESMTPS id 9B3C2; Mon, 7 Dec 2026 09:15:02 -0700
+From: Example Coffee Roasters <news@example.com>
+To: alex.morgan@example.org
+Subject: December roast notes and a new brew guide
+Date: Mon, 7 Dec 2026 09:15:00 -0700
+Message-ID: <20261207091500.7731@news.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset="utf-8"
+
+Hi Alex,
+
+This month we are roasting a washed coffee with notes of cherry and cocoa.
+Read the new pour-over guide: https://www.example.com/blog/pour-over-guide
+
+You get this email because you signed up at example.com.
+Unsubscribe: https://www.example.com/unsubscribe?id=7731
+
+--b1
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Hi Alex,</p>
+<p>This month we are roasting a washed coffee with notes of cherry and cocoa.</p>
+<p><a href="https://www.example.com/blog/pour-over-guide">Read the new pour-over guide</a></p>
+<p style="font-size:small">You get this email because you signed up at example.com.
+<a href="https://www.example.com/unsubscribe?id=7731">Unsubscribe</a></p>
+</body></html>
+
+--b1--

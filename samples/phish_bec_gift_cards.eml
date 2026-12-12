@@ -1,0 +1,28 @@
+Return-Path: <morgan.ellis.office@example.net>
+Received: from mx.example.org (mx.example.org [192.0.2.10])
+	by inbox.example.org with ESMTPS id 9E1F7; Fri, 11 Dec 2026 10:12:08 -0700
+Authentication-Results: mx.example.org;
+	spf=pass smtp.mailfrom=example.net;
+	dkim=pass header.d=example.net;
+	dmarc=pass header.from=example.net
+Received: from smtp.example.net (smtp.example.net [192.0.2.150])
+	by mx.example.org with ESMTPS id 4B6D2; Fri, 11 Dec 2026 10:12:06 -0700
+From: Morgan Ellis <morgan.ellis.office@example.net>
+Reply-To: m.ellis.ceo@example.com
+To: alex.morgan@example.org
+Subject: Quick favor
+Date: Fri, 11 Dec 2026 10:12:00 -0700
+Message-ID: <qf-20261211@example.net>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Alex,
+
+Are you at your desk? I need you to pick up six gift cards for a client
+today, $200 each. I'm in a meeting all afternoon so I can't take calls.
+Keep this between us until it's done, I'll explain later.
+
+Reply with the card codes as soon as possible.
+
+Morgan
+Sent from my phone

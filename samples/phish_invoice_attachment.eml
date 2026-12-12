@@ -1,0 +1,46 @@
+Return-Path: <ap@vendor-billing.example.net>
+Received: from mx.example.org (mx.example.org [192.0.2.10])
+	by inbox.example.org with ESMTPS id 6A2B9; Thu, 10 Dec 2026 11:20:45 -0700
+Authentication-Results: mx.example.org;
+	spf=softfail smtp.mailfrom=vendor-billing.example.net;
+	dkim=none;
+	dmarc=none header.from=vendor-billing.example.net
+Received: from smtp.vendor-billing.example.net (unknown [192.0.2.140])
+	by mx.example.org with ESMTP id 3E7C1; Thu, 10 Dec 2026 11:20:43 -0700
+From: Accounts Payable <ap@vendor-billing.example.net>
+To: alex.morgan@example.org
+Subject: Payment overdue: Invoice #4471
+Date: Thu, 10 Dec 2026 11:20:00 -0700
+Message-ID: <inv4471@vendor-billing.example.net>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b3"
+
+--b3
+Content-Type: text/plain; charset="utf-8"
+
+Hello,
+
+Please see the attached invoice. Payment is overdue and must be processed
+immediately to avoid a late fee.
+
+The remittance advice is also attached. If the document looks blank,
+click "Enable Content" at the top to view it.
+
+Regards,
+Accounts Payable
+
+--b3
+Content-Type: application/octet-stream; name="Invoice_4471.pdf.exe"
+Content-Disposition: attachment; filename="Invoice_4471.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVogVGhpcyBpcyBub3QgYSByZWFsIHByb2dyYW0uIFN5bnRoZXRpYyB0ZXN0IGZpbGUgZm9yIHBoaXNoLXRyaWFnZS4K
+
+--b3
+Content-Type: application/vnd.ms-word.document.macroEnabled.12; name="Remittance_Advice.docm"
+Content-Disposition: attachment; filename="Remittance_Advice.docm"
+Content-Transfer-Encoding: base64
+
+UEsDBCBTeW50aGV0aWMgcGxhY2Vob2xkZXIsIG5vdCBhIHJlYWwgT2ZmaWNlIGZpbGUuCg==
+
+--b3--

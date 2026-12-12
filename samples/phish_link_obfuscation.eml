@@ -1,0 +1,41 @@
+Return-Path: <notify@parcel-status.example.net>
+Received: from mx.example.org (mx.example.org [192.0.2.10])
+	by inbox.example.org with ESMTPS id 2F8D3; Fri, 11 Dec 2026 08:05:31 -0700
+Authentication-Results: mx.example.org;
+	spf=pass smtp.mailfrom=parcel-status.example.net;
+	dkim=pass header.d=parcel-status.example.net;
+	dmarc=none header.from=parcel-status.example.net
+Received: from out.parcel-status.example.net (out.parcel-status.example.net [192.0.2.88])
+	by mx.example.org with ESMTPS id 8C4A0; Fri, 11 Dec 2026 08:05:29 -0700
+From: Parcel Tracking <notify@parcel-status.example.net>
+To: alex.morgan@example.org
+Subject: Your parcel is on hold - action required
+Date: Fri, 11 Dec 2026 08:05:00 -0700
+Message-ID: <hold-88231@parcel-status.example.net>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b4"
+
+--b4
+Content-Type: text/plain; charset="utf-8"
+
+Dear customer,
+
+Your parcel 88231 is on hold because of an unpaid customs fee of $1.99.
+If the fee is not paid within 48 hours the parcel will be returned to sender.
+
+Track parcel: http://192.0.2.45/track?id=88231
+Pay the fee: https://xn--xample-pay-jsi.com/checkout
+
+--b4
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear customer,</p>
+<p>Your parcel 88231 is on hold because of an unpaid customs fee of $1.99.
+If the fee is not paid within 48 hours the parcel will be returned to sender.</p>
+<p><a href="http://192.0.2.45/track?id=88231">Track parcel</a></p>
+<p><a href="http://parcel-status.example.net@192.0.2.45/pay">Update your payment details</a></p>
+<p><a href="https://xn--xample-pay-jsi.com/checkout">Pay with Example Pay</a></p>
+</body></html>
+
+--b4--

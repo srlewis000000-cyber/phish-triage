@@ -1,0 +1,2 @@
+# Keep sample emails byte-for-byte identical on every OS, so their SHA-256 never changes.
+*.eml -text

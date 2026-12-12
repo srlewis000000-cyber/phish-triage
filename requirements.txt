@@ -1,0 +1,4 @@
+# Runtime: only needed for --ai-summary. Everything else is standard library.
+anthropic==2.20.0
+# Tests
+pytest==9.2.0
