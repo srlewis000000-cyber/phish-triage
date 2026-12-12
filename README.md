@@ -6,9 +6,9 @@ The analysis uses only the Python standard library. There is an optional `--ai-s
 
 ![CI](https://github.com/srlewis000000-cyber/phish-triage/actions/workflows/ci.yml/badge.svg)
 
-## Why I built it
+## Why this tool
 
-When someone reports a phishing email, the first look is usually the same checklist: who really sent it, did it pass SPF/DKIM/DMARC, where do the links actually go, and what are the attachments. I wanted to turn that checklist into code and make the tool show its work, so an analyst can agree or disagree with each point instead of trusting a single number.
+When someone reports a phishing email, the first look is usually the same checklist: who really sent it, did it pass SPF/DKIM/DMARC, where do the links actually go, and what are the attachments. This tool turns that checklist into code and shows its work, so an analyst can agree or disagree with each point instead of trusting a single number.
 
 ## What it checks
 
@@ -141,9 +141,9 @@ tests/            pytest suite
 - `Authentication-Results` is trusted as written. In real life you should only trust the header your own mail gateway added.
 - Wording rules are English only and easy to dodge.
 - Archives, PDFs and images are not opened, so links inside them (or QR codes) are missed.
-- The weights are my own judgment, not tuned on real data.
+- The weights are judgment calls, not tuned on real data.
 
-## What I learned
+## Key takeaways
 
 - How MIME is put together: `multipart/alternative` vs `multipart/mixed`, `Content-Disposition`, base64 transfer encoding, and why `policy.default` in the `email` package is nicer to work with than the old API.
 - SPF, DKIM and DMARC check different things, and a pass does not mean the email is safe. The BEC sample passes all three.
